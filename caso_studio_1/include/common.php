@@ -16,16 +16,16 @@ function scriviNavBar(){
                     <a class="nav-link" aria-current="page" href="index.php">Dashboard</a>
                     </li>
                     <li class="nav-item">
-                    <a class="nav-link" href="articolo.php?scelta=listaCitta">Città</a>
+                    <a class="nav-link" href="articolo.php?scelta=listaArticoli">Articoli</a>
                     </li>
                     <li class="nav-item">
-                    <a class="nav-link" href="cliente.php?scelta=listaSala">Sale</a>
+                    <a class="nav-link" href="cliente.php?scelta=listaClienti">Clienti</a>
                     </li>
                     <li class="nav-item">
-                    <a class="nav-link" href="fornitore.php?scelta=listaSpettacoloTipologia">Spettacolo e Tipologia</a>
+                    <a class="nav-link" href="fornitore.php?scelta=listaFornitori">Fornitori</a>
                     </li>                    
                     <li class="nav-item">
-                    <a class="nav-link" href="ordine.php?scelta=listaDateProgrammate">Programmazione</a>
+                    <a class="nav-link" href="ordine.php?scelta=listaOrdini">Ordini</a>
                     </li>
                 </ul>
             </div>
