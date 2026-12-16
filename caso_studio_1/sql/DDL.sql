@@ -1,4 +1,5 @@
-CREATE database IF NOT EXISTS magazzino;
+CREATE DATABASE IF NOT EXISTS magazzino;
+
 CREATE TABLE IF NOT EXISTS articolo(
     codice VARCHAR(20) PRIMARY KEY,
     codice_oe VARCHAR(20) NOT NULL UNIQUE,

@@ -2,7 +2,7 @@
 $DB_HOST="localhost";
 $DB_USER="root";
 $DB_PASSWORD="root";
-$DB_NAME="cs05_p73";
+$DB_NAME="magazzino";
 
 function scriviNavBar(){
     echo('<nav class="navbar navbar-expand-lg bg-body-tertiary mb-2">

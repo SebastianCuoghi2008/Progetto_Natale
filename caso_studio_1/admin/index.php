@@ -19,17 +19,15 @@
             <?php scriviNavBar(); ?>
             <!-- FINE NAVBAR -->
             
-            <!-- INIZIO DASHBOARD 
-                - Riepilogo i dati presenti nelle varie tabelle accedendo al database
-            -->
+            <!-- INIZIO DASHBOARD -->
             <?php
                 $db = new mysqli($DB_HOST, $DB_USER, $DB_PASSWORD, $DB_NAME);
             ?>
             <div class="row">
                 <div class="col-4">
-                    <div class="alert alert-success text-center" role="alert"><h3>Città</h3>
+                    <div class="alert alert-success text-center" role="alert"><h3>Clienti</h3>
                     <?php
-                        $sql = "SELECT COUNT(id) AS totale FROM citta";
+                        $sql = "SELECT COUNT(codice) AS totale FROM cliente";
                         $rs = $db->query($sql);
                         $row = $rs->fetch_assoc();
                         echo('<h1><p class="text-center text-primary fw-bold">'.$row['totale'].'</p></h1>');
@@ -37,9 +35,9 @@
                     </div>
                 </div>
                 <div class="col-4">
-                    <div class="alert alert-success text-center" role="alert"><h3>Sale</h3>
+                    <div class="alert alert-success text-center" role="alert"><h3>Articoli</h3>
                     <?php
-                        $sql = "SELECT COUNT(id) AS totale FROM sala";
+                        $sql = "SELECT COUNT(codice) AS totale FROM articolo";
                         $rs = $db->query($sql);
                         $row = $rs->fetch_assoc();
                         echo('<h1><p class="text-center text-primary fw-bold">'.$row['totale'].'</p></h1>');
@@ -47,9 +45,9 @@
                     </div>
                 </div>
                 <div class="col-4">
-                    <div class="alert alert-success text-center" role="alert"><h3>Tipologie Spettacoli</h3>
+                    <div class="alert alert-success text-center" role="alert"><h3>Fornitori</h3>
                     <?php
-                        $sql = "SELECT COUNT(id) AS totale FROM tipologia_spettacolo";
+                        $sql = "SELECT COUNT(partita_iva) AS totale FROM fornitore";
                         $rs = $db->query($sql);
                         $row = $rs->fetch_assoc();
                         echo('<h1><p class="text-center text-primary fw-bold">'.$row['totale'].'</p></h1>');
@@ -59,9 +57,9 @@
             </div>
             <div class="row">
                 <div class="col-6">
-                    <div class="alert alert-success text-center" role="alert"><h3>Spettacoli Disponibili</h3>
+                    <div class="alert alert-success text-center" role="alert"><h3>Forniture</h3>
                     <?php
-                        $sql = "SELECT COUNT(id) AS totale FROM spettacolo";
+                        $sql = "SELECT COUNT(partita_iva) AS totale FROM rifornisce";
                         $rs = $db->query($sql);
                         $row = $rs->fetch_assoc();
                         echo('<h1><p class="text-center text-primary fw-bold">'.$row['totale'].'</p></h1>');
@@ -69,9 +67,9 @@
                     </div>
                 </div>
                 <div class="col-6">
-                    <div class="alert alert-success text-center" role="alert"><h3>Spettacoli Programmati</h3>
+                    <div class="alert alert-success text-center" role="alert"><h3>Ordini</h3>
                     <?php
-                        $sql = "SELECT COUNT(id) AS totale FROM esecuzione";
+                        $sql = "SELECT COUNT(numero) AS totale FROM ordine";
                         $rs = $db->query($sql);
                         $row = $rs->fetch_assoc();
                         echo('<h1><p class="text-center text-primary fw-bold">'.$row['totale'].'</p></h1>');
